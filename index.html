@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>无效社交：云朵与蛋卷 | Cloud & Eggroll Gallery</title>
+    <style>
+        :root {
+            --primary: #cba052;
+            --bg: #f8f8f8;
+            --text: #333;
+            --card-bg: #fff;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            width: 100%;
+            background-color: #fff;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-image: url('https://sc02.alicdn.com/kf/A45eadf405c67474aa45a7f58b7f54bb22.png');
+            background-size: cover;
+            background-position: center;
+            border: 3px solid var(--primary);
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 20px;
+            margin: 0;
+            color: var(--text);
+        }
+        .slogan {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+        main {
+            width: 100%;
+            max-width: 600px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+        .card:active {
+            transform: scale(0.98);
+        }
+        .thumbnail {
+            width: 100%;
+            aspect-ratio: 9/16;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .thumbnail iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .episode-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .episode-desc {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #eee;
+            color: #555;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 5px;
+            margin-top: 10px;
+        }
+        footer {
+            margin: 40px 0;
+            font-size: 12px;
+            color: #999;
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 18px; }
+            .logo { width: 100px; height: 100px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"></div>
+        <h1>无效社交：云朵与蛋卷</h1>
+        <div class="slogan">Stay Fluffy, Stay Happy!</div>
+    </header>
+
+    <main>
+        <!-- Episode 1 -->
+        <div class="card">
+            <div class="thumbnail">
+                <!-- Embedding the YouTube Short -->
+                <iframe src="https://www.youtube.com/embed/msMvjBbML0c?autoplay=0" allowfullscreen></iframe>
+            </div>
+            <div class="card-content">
+                <div class="episode-title">第1集 | 踢你下桌</div>
+                <div class="episode-desc">蛋卷下巴搁上桌沿，云朵决定用重力教他做狗。从未成功，从未放弃。</div>
+                <div class="tag">#无效社交</div>
+                <div class="tag">#Cloud&Eggroll</div>
+                <div class="tag">#FunnyPets</div>
+            </div>
+        </div>
+
+        <!-- Placeholder for next episodes -->
+        <div class="card" style="opacity: 0.6; filter: grayscale(1);">
+            <div class="card-content" style="text-align: center; padding: 40px;">
+                <div class="episode-title">第2集 | 敬请期待</div>
+                <div class="episode-desc">即将上线...</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Ineffective Social Series. Powered by Accio.
+    </footer>
+</body>
+</html>
